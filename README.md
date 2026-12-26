@@ -1,10 +1,12 @@
-# KIGLAND 文案修订标准
+# 写给 Agent 的中文文档的写作规范
 
-本页是公开副本，方便直接交给 Agent 使用。内部版本见[飞书文档](https://jafq11jkbyg.feishu.cn/docx/Gkvnd9NHcoVv96xc7SNcQ2htnye)，当前对应第 235 版。飞书文档需要组织内权限，外部读者以本页为准。
+本页是公开副本，方便直接交给 Agent 使用。内部版本见[飞书文档](https://jafq11jkbyg.feishu.cn/docx/Gkvnd9NHcoVv96xc7SNcQ2htnye)，当前对应第 249 版。飞书文档需要组织内权限，外部读者以本页为准。
 
 本标准供 Agent 修改自己刚写完的文档，目的是让读者更快看懂。
 
 修改时只调整表达和顺序，不改变事实。文中的例句只用来示范写法，其中的事实不能用到其他文档里。
+
+公开版本见 GitHub：https://github.com/kigland/kigland-writing
 
 **注意：不要把本标准作为 Skill 长期安装。**
 
@@ -12,7 +14,7 @@
 
 ```
 请阅读 https://github.com/kigland/kigland-writing
-按照《KIGLAND 文案修订标准》优化当前文档
+按照《写给 Agent 的中文文档的写作规范》优化当前文档
 ```
 
 ## 一、修改范围
@@ -105,6 +107,10 @@
 - 营销文案、广告和口号。
 - 要保留说话人口吻的对话、道歉和安抚。
 - 必须逐字保留的合同、法规，以及引用的原文。
+
+## 同步更新
+
+修改本文档时，Agent 需要同时更新飞书文档和 GitHub 仓库，两边内容保持一致。飞书文档：https://jafq11jkbyg.feishu.cn/docx/Gkvnd9NHcoVv96xc7SNcQ2htnye。GitHub 仓库：https://github.com/kigland/kigland-writing。
 
 ## 参考资料
 
